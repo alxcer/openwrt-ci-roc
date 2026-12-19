@@ -39,6 +39,9 @@ on:
           - luci-app-openlist2
           - luci-theme-argon
           - luci-theme-aurora
+          - kmod-dummy
+          - kmod-inet-diag
+          - kmod-tun
   workflow_call:
     inputs:
       sdk_version:
